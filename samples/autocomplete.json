@@ -1,0 +1,30 @@
+{
+  "params": {
+    "q": "tesla"
+  },
+  "response": {
+    "search_parameters": {
+      "keyword": "tesla",
+      "geo": "Worldwide",
+      "hl": "en"
+    },
+    "suggestions": [
+      {
+        "value": "Tesla",
+        "type": "Automobile make",
+        "id": "/m/0j6n6s8"
+      },
+      {
+        "value": "Tesla Model Y",
+        "type": "SUV",
+        "id": "/g/11gb_4f22x"
+      },
+      {
+        "value": "Tesla",
+        "type": "Band",
+        "id": "/m/036wfx"
+      }
+    ],
+    "response_time_ms": 152
+  }
+}

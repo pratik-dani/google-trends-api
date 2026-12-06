@@ -1,0 +1,41 @@
+{
+  "params": {
+    "q": "coffee",
+    "geo": "US",
+    "date": "today 12-m"
+  },
+  "response": {
+    "interest_by_region": [
+      {
+        "geo": "US-WY",
+        "location": "Wyoming",
+        "value": 100,
+        "max_value_index": 0,
+        "formatted_value": "100",
+        "has_data": true
+      },
+      {
+        "geo": "US-HI",
+        "location": "Hawaii",
+        "value": 46,
+        "max_value_index": 0,
+        "formatted_value": "46",
+        "has_data": true
+      },
+      {
+        "geo": "US-KS",
+        "location": "Kansas",
+        "value": 42,
+        "max_value_index": 0,
+        "formatted_value": "42",
+        "has_data": true
+      }
+    ],
+    "queries": [
+      "coffee"
+    ],
+    "geo": "US",
+    "date": "today 12-m",
+    "response_time_ms": 359
+  }
+}

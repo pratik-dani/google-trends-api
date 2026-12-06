@@ -1,0 +1,56 @@
+{
+  "params": {
+    "q": "tesla",
+    "geo": "US",
+    "time_range": "1y"
+  },
+  "response": {
+    "search_parameters": {
+      "keyword": "tesla",
+      "geo": "US",
+      "time_range": "today+12-m",
+      "hl": "en",
+      "search_type": "web"
+    },
+    "timeline_data": [
+      {
+        "timestamp": 1760832000,
+        "date": "Oct 19 – 25, 2025",
+        "value": 40
+      },
+      {
+        "timestamp": 1761436800,
+        "date": "Oct 26 – Nov 1, 2025",
+        "value": 39
+      },
+      {
+        "timestamp": 1762041600,
+        "date": "Nov 2 – 8, 2025",
+        "value": 45
+      }
+    ],
+    "interest_over_time": {
+      "average": 49.13,
+      "max_value": 100,
+      "min_value": 39,
+      "data_points": [
+        {
+          "timestamp": 1760832000,
+          "date": "Oct 19 – 25, 2025",
+          "value": 40
+        },
+        {
+          "timestamp": 1761436800,
+          "date": "Oct 26 – Nov 1, 2025",
+          "value": 39
+        },
+        {
+          "timestamp": 1762041600,
+          "date": "Nov 2 – 8, 2025",
+          "value": 45
+        }
+      ]
+    },
+    "response_time_ms": 320
+  }
+}

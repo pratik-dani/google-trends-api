@@ -1,0 +1,56 @@
+{
+  "params": {
+    "q": "tesla",
+    "geo": "US"
+  },
+  "response": {
+    "search_parameters": {
+      "keyword": "tesla",
+      "geo": "US",
+      "hl": "en",
+      "search_type": "web"
+    },
+    "related_queries": [
+      {
+        "query": "tesla stock",
+        "value": 100,
+        "formatted_value": "100",
+        "explore_url": "https://trends.google.com/trends/explore?q=tesla+stock&date=today+12-m&geo=US"
+      },
+      {
+        "query": "tesla model y",
+        "value": 87,
+        "formatted_value": "87",
+        "explore_url": "https://trends.google.com/trends/explore?q=tesla+model+y&date=today+12-m&geo=US"
+      },
+      {
+        "query": "tesla price",
+        "value": 80,
+        "formatted_value": "80",
+        "explore_url": "https://trends.google.com/trends/explore?q=tesla+price&date=today+12-m&geo=US"
+      }
+    ],
+    "related_queries_rising": [
+      {
+        "query": "spcx stock",
+        "value": 26150,
+        "formatted_value": "Breakout",
+        "explore_url": "https://trends.google.com/trends/explore?q=spcx+stock&date=today+12-m&geo=US"
+      },
+      {
+        "query": "spcx stock price",
+        "value": 11350,
+        "formatted_value": "Breakout",
+        "explore_url": "https://trends.google.com/trends/explore?q=spcx+stock+price&date=today+12-m&geo=US"
+      },
+      {
+        "query": "tesla roadster event",
+        "value": 3600,
+        "formatted_value": "+3,600%",
+        "explore_url": "https://trends.google.com/trends/explore?q=tesla+roadster+event&date=today+12-m&geo=US"
+      }
+    ],
+    "notice": "Google Trends currently returns no related topics for this search. related_topics and related_topics_rising are empty.",
+    "response_time_ms": 2454
+  }
+}

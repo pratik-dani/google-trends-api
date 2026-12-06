@@ -1,0 +1,87 @@
+{
+  "params": {
+    "geo": "US",
+    "hl": "en",
+    "hours": "24",
+    "num_news": "3"
+  },
+  "response": {
+    "search_parameters": {
+      "geo": "US",
+      "hl": "en",
+      "hours": 24,
+      "num_news": 3,
+      "only_active": false,
+      "sort": "relevance"
+    },
+    "trending_now": [
+      {
+        "query": "kimberly powell",
+        "geo": "US",
+        "start_timestamp": 1794433800,
+        "active": true,
+        "search_volume": 500000,
+        "search_volume_formatted": "500K+",
+        "increase_percentage": 1000,
+        "categories": [
+          {
+            "id": 11,
+            "name": "Other"
+          }
+        ],
+        "trend_breakdown": [
+          "kimberly powell",
+          "kimberly powell nvidia",
+          "jensen huang second affair"
+        ],
+        "news_id": 4924224457,
+        "explore_url": "https://trends.google.com/trends/explore?q=kimberly+powell&geo=US&hl=en"
+      },
+      {
+        "query": "building collapse nyc",
+        "geo": "US",
+        "start_timestamp": 1794433200,
+        "active": true,
+        "search_volume": 200000,
+        "search_volume_formatted": "200K+",
+        "increase_percentage": 1000,
+        "categories": [
+          {
+            "id": 11,
+            "name": "Other"
+          }
+        ],
+        "trend_breakdown": [
+          "building collapse nyc",
+          "brooklyn building",
+          "brooklyn building collapse"
+        ],
+        "news_id": 4931227855,
+        "explore_url": "https://trends.google.com/trends/explore?q=building+collapse+nyc&geo=US&hl=en"
+      },
+      {
+        "query": "anthony clark",
+        "geo": "US",
+        "start_timestamp": 1794440400,
+        "active": true,
+        "search_volume": 200000,
+        "search_volume_formatted": "200K+",
+        "increase_percentage": 1000,
+        "categories": [
+          {
+            "id": 4,
+            "name": "Entertainment"
+          }
+        ],
+        "trend_breakdown": [
+          "anthony clark",
+          "anthony clark comedian",
+          "anthony clark cause of death"
+        ],
+        "news_id": 4931487244,
+        "explore_url": "https://trends.google.com/trends/explore?q=anthony+clark&geo=US&hl=en"
+      }
+    ],
+    "response_time_ms": 557
+  }
+}
